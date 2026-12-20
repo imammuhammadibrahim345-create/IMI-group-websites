@@ -1,0 +1,105 @@
+diff --git a/root/cyber-lab/styles.css b/root/cyber-lab/styles.css
+index 0000000..0000000 100644
+--- a/root/cyber-lab/styles.css
++++ b/root/cyber-lab/styles.css
+@@ -1,260 +1,260 @@
+ :root {
+   color-scheme: dark;
+   --ink: #e9eee9;
+   --muted: #9da9a1;
+   --bg: #101512;
+   --panel: #171e19;
+   --line: #2a362e;
+   --green: #b6f36b;
+   --orange: #ff9a61;
+   --grey: #c1c8cc;
+   font-family: "Trebuchet MS", Arial, sans-serif;
+   scroll-behavior: smooth;
+ }
+ 
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--ink); }
+ a { color: inherit; text-decoration: none; }
+ .topbar { height: 74px; padding: 0 7.2%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+ .brand { display: inline-flex; align-items: center; gap: 9px; font: 600 12px "DM Mono", monospace; letter-spacing: .07em; }
+ .brand-mark { width: 25px; height: 25px; display: grid; place-items: center; background: var(--green); color: #172015; font: 700 14px "Space Grotesk", sans-serif; }
+ .brand-muted { color: var(--green); margin: 0 -7px; }
+ nav { display: flex; gap: 33px; color: var(--muted); font-size: 12px; }
+ nav a:hover, .text-link:hover { color: var(--green); }
+ .lab-label, .eyebrow, .card-index, .card-kicker, .card-tag, .node, .art-caption, footer > span { font-family: "Courier New", monospace; }
+ .lab-label { color: var(--muted); font-size: 9px; letter-spacing: .1em; }
+ .status-dot { display: inline-block; height: 6px; width: 6px; border-radius: 50%; background: var(--green); margin: 0 7px 1px 0; box-shadow: 0 0 12px #b6f36b88; }
+ .hero { min-height: 570px; padding: 92px 12% 78px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4%; overflow: hidden; }
+ .eyebrow { color: var(--muted); font-size: 9px; letter-spacing: .12em; }
+ .eyebrow span { color: var(--green); }
+ h1, h2, h3, p { margin-top: 0; }
+ h1, h2 { font-family: "Trebuchet MS", Arial, sans-serif; font-weight: 500; letter-spacing: -.055em; }
+ h1 { margin: 26px 0 20px; font-size: clamp(48px, 6vw, 76px); line-height: .99; }
+ h1 em, h2 em { color: var(--green); font-style: normal; }
+ .hero-intro { max-width: 390px; color: var(--muted); line-height: 1.75; font-size: 14px; }
+ .text-link { display: inline-flex; gap: 14px; align-items: center; margin-top: 25px; color: var(--green); font: 10px "DM Mono", monospace; letter-spacing: .05em; }
+ .hero-art { position: relative; height: 360px; display: grid; place-items: center; }
+ .orbit { position: absolute; border: 1px solid #334239; border-radius: 50%; transform: rotate(-25deg); }
+ .orbit-one { width: 230px; height: 230px; }
+ .orbit-two { width: 340px; height: 195px; transform: rotate(38deg); }
+ .orbit-three { width: 370px; height: 280px; transform: rotate(-52deg); border-color: #26342b; }
+ .core { width: 92px; height: 92px; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid var(--green); border-radius: 50%; background: #19221b; box-shadow: 0 0 45px #b6f36b1a; color: var(--green); z-index: 1; }
+ .core span { font: 10px "DM Mono", monospace; letter-spacing: .18em; }
+ .core strong { font: 30px "Trebuchet MS", Arial, sans-serif; line-height: 1; }
+ .node { position: absolute; background: var(--bg); color: var(--muted); padding: 5px 8px; font-size: 8px; letter-spacing: .05em; }
+ .node-a { top: 43px; left: 22%; }.node-b { top: 48%; right: 3%; }.node-c { bottom: 42px; left: 23%; }
+ .art-caption { position: absolute; right: 11%; bottom: 40px; color: #627168; font-size: 8px; line-height: 1.7; letter-spacing: .1em; }
+ .section-wrap { padding: 92px 12%; }
+ .field-guide { background: #141a16; }
+ .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 50px; margin-bottom: 40px; }
+ h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.08; margin: 18px 0 0; }
+ .section-note { width: 285px; color: var(--muted); font-size: 12px; line-height: 1.75; margin: 0 0 4px; }
+ .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+ .guide-card { min-height: 360px; padding: 22px 22px 20px; border: 1px solid var(--line); background: var(--panel); position: relative; }
+ .card-top { display: flex; justify-content: space-between; align-items: center; }
+ .card-index { color: var(--muted); font-size: 8px; letter-spacing: .1em; }
+ .card-symbol { font-size: 20px; color: var(--green); }
+ .card-black .card-symbol { color: var(--orange); }.card-grey .card-symbol { color: var(--grey); }
+ .card-kicker { color: var(--muted); font-size: 8px; letter-spacing: .13em; margin: 36px 0 8px; }
+ .guide-card h3 { font: 500 25px "Trebuchet MS", Arial, sans-serif; margin-bottom: 12px; }
+ .guide-card > p:not(.card-kicker) { min-height: 62px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+ .guide-card ul { list-style: none; padding: 0; margin: 18px 0 28px; }
+ .guide-card li { border-top: 1px solid var(--line); padding: 9px 0; color: #cbd2cc; font-size: 10px; }
+ .guide-card li::before { content: "↳"; color: var(--green); padding-right: 8px; }
+ .card-black li::before { color: var(--orange); }.card-grey li::before { color: var(--grey); }
+ .card-tag { display: inline-block; padding: 6px 7px; border: 1px solid #3e5730; color: var(--green); font-size: 7px; letter-spacing: .08em; }
+ .tag-alert { border-color: #654132; color: var(--orange); }.tag-caution { border-color: #475158; color: var(--grey); }
+ .principles { display: grid; grid-template-columns: .9fr 1.1fr; gap: 12%; padding: 98px 15%; }
+ .principle-intro h2 { font-size: 40px; }
+ .principle-intro > p:last-child { max-width: 300px; margin-top: 20px; color: var(--muted); font-size: 12px; line-height: 1.75; }
+ .principle-list article { display: grid; grid-template-columns: 42px 1fr; gap: 10px; border-bottom: 1px solid var(--line); padding: 0 0 17px; margin-bottom: 17px; }
+ .principle-list article > span { color: var(--green); font: 10px "DM Mono", monospace; padding-top: 3px; }
+ .principle-list h3 { margin: 0 0 6px; font: 500 14px "Trebuchet MS", Arial, sans-serif; }
+ .principle-list p { color: var(--muted); font-size: 10px; line-height: 1.6; margin: 0; }
+ .quick-check { background: #b6f36b; color: #172015; display: grid; grid-template-columns: 1fr 1fr; gap: 8%; align-items: center; }
+ .quick-check .eyebrow, .quick-check .eyebrow span { color: #455b32; }
+ .quick-check h2 { font-size: clamp(30px, 4vw, 43px); }
+ .check-prompt { color: #45533a; font-size: 12px; margin: 17px 0 0; }
+ .quiz { display: grid; gap: 8px; }
+ .quiz-option { text-align: left; padding: 13px 15px; border: 1px solid #778f57; background: transparent; color: #26341e; cursor: pointer; font: 11px "Trebuchet MS", Arial, sans-serif; transition: background .15s, color .15s; }
+ .quiz-option:hover, .quiz-option:focus-visible { background: #213019; color: var(--green); outline: none; }
+ .quiz-feedback { min-height: 32px; color: #36472b; font-size: 10px; line-height: 1.5; margin: 6px 0 0; }
+ footer { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 28px 7.2%; color: var(--muted); }
+ footer p { margin: 0; font-size: 10px; } footer > span { font-size: 8px; letter-spacing: .08em; }
+ 
+ @media (max-width: 800px) {
+   .topbar { padding: 0 5%; } nav { gap: 14px; } .lab-label { display: none; }
+   .hero { padding: 72px 8% 50px; grid-template-columns: 1fr; gap: 15px; }
+   .hero-art { height: 290px; }.section-wrap { padding: 70px 8%; }
+   .section-heading { display: block; }.section-note { width: auto; margin-top: 20px; max-width: 440px; }
+   .cards { grid-template-columns: 1fr; }.guide-card { min-height: auto; }
+   .guide-card > p:not(.card-kicker) { min-height: 0; }.principles { padding: 75px 8%; grid-template-columns: 1fr; gap: 35px; }
+   .quick-check { grid-template-columns: 1fr; gap: 26px; }
+ }
+ @media (max-width: 500px) {
+   .topbar { height: auto; min-height: 64px; flex-wrap: wrap; padding: 13px 5%; gap: 12px; }
+   nav { order: 2; width: 100%; justify-content: space-between; font-size: 10px; }
+   .hero { padding-left: 7%; padding-right: 7%; } .hero-art { transform: scale(.85); margin: -5px -25px; }
+   .section-wrap, .principles { padding-left: 7%; padding-right: 7%; }
+   footer { padding: 25px 7%; align-items: flex-start; flex-direction: column; gap: 14px; }
+ }
