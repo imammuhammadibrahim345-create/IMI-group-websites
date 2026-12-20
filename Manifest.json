@@ -1,0 +1,15 @@
+{
+  "name": "IMI Group",
+  "short_name": "IMI Group",
+  "start_url": "/IMI-group-websites/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a7a42",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
