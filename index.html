@@ -1,0 +1,133 @@
+diff --git a/root/cyber-lab/index.html b/root/cyber-lab/index.html
+index 0000000..0000000 100644
+--- a/root/cyber-lab/index.html
++++ b/root/cyber-lab/index.html
+@@ -1,129 +1,129 @@
+ <!doctype html>
+ <html lang="en">
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="description" content="An interactive guide to cybersecurity ethics, black-hat activity, and grey-hat boundaries.">
+   <title>Signal / Noise — Cybersecurity Field Guide</title>
+   <link rel="stylesheet" href="styles.css">
+   <script src="app.js" defer></script>
+ </head>
+ <body>
+   <header class="topbar">
+     <a class="brand" href="#home" aria-label="Signal Noise home"><span class="brand-mark">S</span> SIGNAL<span class="brand-muted">/</span>NOISE</a>
+     <nav aria-label="Main navigation">
+       <a href="#field-guide">Field guide</a>
+       <a href="#principles">Principles</a>
+       <a href="#check">Quick check</a>
+     </nav>
+     <span class="lab-label"><span class="status-dot"></span> EDUCATION MODE</span>
+   </header>
+ 
+   <main id="home">
+     <section class="hero">
+       <div class="hero-copy">
+         <p class="eyebrow"><span>01</span> &nbsp; CYBERSECURITY, WITH CONTEXT</p>
+         <h1>Know the line<br>between <em>curiosity</em><br>and harm.</h1>
+         <p class="hero-intro">A visual field guide to security work, authorization, and the difference between black-hat and grey-hat behavior.</p>
+         <a class="text-link" href="#field-guide">Explore the field guide <span aria-hidden="true">↘</span></a>
+       </div>
+       <div class="hero-art" aria-label="Decorative network diagram">
+         <div class="orbit orbit-one"></div>
+         <div class="orbit orbit-two"></div>
+         <div class="orbit orbit-three"></div>
+         <div class="core"><span>SEC</span><strong>+</strong></div>
+         <span class="node node-a">01 / SCOPE</span>
+         <span class="node node-b">02 / CONSENT</span>
+         <span class="node node-c">03 / REPORT</span>
+         <span class="art-caption">TRUST IS THE<br>PERIMETER.</span>
+       </div>
+     </section>
+ 
+     <section class="field-guide section-wrap" id="field-guide">
+       <div class="section-heading">
+         <div>
+           <p class="eyebrow"><span>02</span> &nbsp; THE FIELD GUIDE</p>
+           <h2>Three mindsets.<br><em>One critical boundary.</em></h2>
+         </div>
+         <p class="section-note">The key distinction is authorization. A technique alone does not make work ethical; permission, purpose, and impact matter.</p>
+       </div>
+ 
+       <div class="cards">
+         <article class="guide-card card-cyber">
+           <div class="card-top"><span class="card-index">A / DEFENSE</span><span class="card-symbol">◈</span></div>
+           <p class="card-kicker">THE BUILDER</p>
+           <h3>Cybersecurity</h3>
+           <p>Protecting systems and people through prevention, monitoring, authorized testing, and responsible response.</p>
+           <ul>
+             <li>Defines scope before testing</li>
+             <li>Reduces risk and protects data</li>
+             <li>Documents and reports findings</li>
+           </ul>
+           <span class="card-tag tag-safe">AUTHORIZED · DEFENSIVE</span>
+         </article>
+ 
+         <article class="guide-card card-black">
+           <div class="card-top"><span class="card-index">B / HARMFUL</span><span class="card-symbol">✳</span></div>
+           <p class="card-kicker">THE INTRUDER</p>
+           <h3>Black hat</h3>
+           <p>Uses security skills without permission to steal, disrupt, extort, or gain unauthorized access.</p>
+           <ul>
+             <li>Acts without consent</li>
+             <li>Causes or risks harm</li>
+             <li>Conceals activity or abuses access</li>
+           </ul>
+           <span class="card-tag tag-alert">UNAUTHORIZED · HARMFUL</span>
+         </article>
+ 
+         <article class="guide-card card-grey">
+           <div class="card-top"><span class="card-index">C / AMBIGUOUS</span><span class="card-symbol">◐</span></div>
+           <p class="card-kicker">THE UNINVITED FINDER</p>
+           <h3>Grey hat</h3>
+           <p>May intend to help, but tests or accesses systems without prior permission. Good intent does not create authorization.</p>
+           <ul>
+             <li>May cross scope without consent</li>
+             <li>Can expose users or services to risk</li>
+             <li>Should stop and use safe disclosure channels</li>
+           </ul>
+           <span class="card-tag tag-caution">NO PRIOR CONSENT · RISKY</span>
+         </article>
+       </div>
+     </section>
+ 
+     <section class="principles" id="principles">
+       <div class="principle-intro">
+         <p class="eyebrow"><span>03</span> &nbsp; THE RULES OF ENGAGEMENT</p>
+         <h2>Good security starts<br>before the first test.</h2>
+         <p>Keep learning in a lab you own or have explicit permission to use. When in doubt, pause.</p>
+       </div>
+       <div class="principle-list">
+         <article><span>01</span><div><h3>Get written permission</h3><p>Confirm who approved the work, what systems are included, and when permission expires.</p></div></article>
+         <article><span>02</span><div><h3>Stay inside scope</h3><p>Test only named assets and methods. Stop if you reach data or systems outside the agreed boundary.</p></div></article>
+         <article><span>03</span><div><h3>Minimize impact</h3><p>Use non-destructive checks, protect private information, and avoid disrupting real users.</p></div></article>
+         <article><span>04</span><div><h3>Report responsibly</h3><p>Share clear, factual findings privately with the authorized owner and follow their disclosure process.</p></div></article>
+       </div>
+     </section>
+ 
+     <section class="quick-check section-wrap" id="check">
+       <div>
+         <p class="eyebrow"><span>04</span> &nbsp; QUICK CHECK</p>
+         <h2>A researcher finds a flaw<br>on a public website.</h2>
+         <p class="check-prompt">They have no permission to test it. What is the safest next step?</p>
+       </div>
+       <div class="quiz">
+         <button class="quiz-option" data-answer="wrong">Try a few more checks to prove impact</button>
+         <button class="quiz-option" data-answer="right">Stop testing and look for the owner’s disclosure process</button>
+         <button class="quiz-option" data-answer="wrong">Share the details publicly right away</button>
+         <p class="quiz-feedback" role="status" aria-live="polite">Choose an answer to see why authorization matters.</p>
+       </div>
+     </section>
+   </main>
+ 
+   <footer>
+     <a class="brand" href="#home"><span class="brand-mark">S</span> SIGNAL<span class="brand-muted">/</span>NOISE</a>
+     <p>Learn responsibly. Test only with permission.</p>
+     <span>LOCAL LEARNING RESOURCE · NO NETWORK ACTIONS</span>
+   </footer>
+ </body>
+ </html>
